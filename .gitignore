@@ -1,0 +1,12 @@
+# SSO session — never commit
+storage_state.json
+browser_profile/
+
+# runtime outputs
+state.json
+manual_repos.txt
+reports/
+
+.venv/
+__pycache__/
+*.pyc

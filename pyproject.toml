@@ -1,0 +1,9 @@
+[project]
+name = "itsec-uploader"
+version = "0.1.0"
+description = "Bulk driver for the EPFL ITSEC CodeAuditor: submit repos, collect reports"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.65.3",
+    "requests>=2.34.2",
+]
